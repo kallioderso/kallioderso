@@ -1,5 +1,9 @@
-<img width="3400" height="920" alt="banner" src="https://github.com/user-attachments/assets/54c48b24-f6e5-424b-9cec-242945b9cd03" />
 ---
+
+<img width="3400" height="920" alt="banner" src="https://github.com/user-attachments/assets/54c48b24-f6e5-424b-9cec-242945b9cd03" />
+
+---
+
 ## Hey everyone 👋
 My name is Pascal, a programmer from Germany.
 
@@ -20,4 +24,5 @@ an very old pc.
 - still student - working on my high school diploma
 - I have 3 dogs and 2 cats
 - I Speak German, English and Frensh
-- My favourite Animal are Bees 🐝
+- My favourite Animals are Bees 🐝
+- I am obsessed with developing the next big Ai model
